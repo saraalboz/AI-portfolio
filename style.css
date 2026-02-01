@@ -1,0 +1,70 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: 'Inter', sans-serif;
+  background: radial-gradient(circle at top, #f6f4ff, #ffffff);
+  color: #1e1e3f;
+  min-height: 100vh;
+}
+
+/* HERO SECTION */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  /* ✅ MODIFICATION MANUELLE */
+  padding: 120px 24px; /* espacement augmenté pour un rendu plus premium */
+}
+
+/* INTRO TEXT */
+.intro {
+  font-size: 18px;
+  color: #5a5bff;
+  margin-bottom: 12px;
+}
+
+/* NAME */
+.name {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(48px, 6vw, 80px);
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+/* SUBTITLE */
+.subtitle {
+  max-width: 720px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #4f52ff;
+  margin-bottom: 40px;
+}
+
+/* BUTTON */
+.cta {
+  background: #f1efff;
+  color: #5a5bff;
+  border: none;
+  padding: 16px 36px;
+  font-size: 16px;
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(90, 91, 255, 0.15);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* ✅ BONUS POLISH */
+.cta:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(90, 91, 255, 0.25);
+}
